@@ -1,0 +1,5 @@
+{
+  "name": "PrintArcade - Secure Local Printing",
+  "description": "A retro arcade-themed single-page application explaining a secure, local automated printing solution.",
+  "requestFramePermissions": []
+}
